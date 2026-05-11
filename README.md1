@@ -1,0 +1,54 @@
+# Disease Prediction System (Healthcare Analytics)
+
+## 📄 Description
+The Disease Prediction System applies machine learning to healthcare data for early disease detection. It uses preprocessing, feature engineering, SMOTE balancing, and multiple classifiers to generate accurate predictions. A Streamlit dashboard allows users to input patient details and receive real‑time results. Graphs and screenshots are stored in the **Disease Prediction Graphs** folder for examiner review.
+
+## 📊 Features
+- **Dataset**: Patient records with age, gender, blood pressure, sugar level, cholesterol, medical history, and symptoms.
+- **Preprocessing**: Encoding categorical variables, splitting blood pressure, and creating engineered features (Symptom Count, BP Risk, Metabolic Risk).
+- **Models**: Logistic Regression, Decision Tree, Random Forest, Naive Bayes, and Support Vector Machine.
+- **Balancing**: SMOTE applied to handle class imbalance.
+- **Dashboard**: Interactive Streamlit app for real‑time predictions.
+- **Visuals**: Graphs and charts stored in `Disease Prediction Graphs/`.
+
+## 📂 Repository Structure
+disease-prediction-system/
+│
+├── README.md
+├── requirements.txt
+├── command_to_run_code.txt
+├── disease_prediction_dataset.xlsx
+├── disease_prediction_notebook.ipynb
+├── disease_prediction_code.py
+├── disease_prediction_dashboard.py
+├── predicted_disease_output_sample.png
+├── Disease Prediction Graphs/
+
+
+## ⚙️ Installation
+Clone the repository and install dependencies:
+```bash
+git clone https://github.com/gayushankarusha/disease-prediction-system.git
+cd disease-prediction-system
+pip install -r requirements.txt
+
+>>bash
+streamlit run disease_prediction_dashboard.py
+Open the link shown in your terminal (usually http://localhost:8501) to access the app.
+
+📈 Outputs
+Disease predictions displayed in the dashboard.
+
+Graphs and charts available in the Disease Prediction Graphs folder.
+
+Sample prediction screenshot: predicted_disease_output_sample.png.
+
+🎯 Goal
+To demonstrate how healthcare analytics and machine learning can support early disease detection, improve decision‑making, and provide examiner‑friendly outputs for academic evaluation.
+
+
+---
+
+✨ This README.md is **complete in one file**: description, features, structure, installation, usage, outputs, and goal.  
+
+Would you like me to now prepare the **requirements.txt file** listing all Python libraries (`pandas`, `scikit-learn`, `streamlit`, `imblearn`, etc.) so your repo runs smoothly for anyone cloning it?
