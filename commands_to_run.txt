@@ -1,0 +1,30 @@
+#TO RUN NOTEBOOK FILE 
+
+1. OPEN TERMINAL(window+R) and enter cmd
+
+2. enter command(ONLY IF U DONT HAVE JUPYTER NOTEBOOK)
+
+python -m notebook
+
+3. Run code in notebook 
+
+4. FINAL YOU CAN SEE WHAT DISEASE IS PREDICTED AND WHICH MODEL IS BEST FOR THIS PROJECT.
+
+------------------------------------------------------------------------------------------------------------------------------
+
+
+#TO RUN DASHBOARD FILE
+
+1. RUN CODE IN VS-CODE AND SAVE FILE
+
+2. SELECT OPEN IN TERMINAL AND ENTER THIS COMMAND IN TERMINAL 
+
+
+        python -m streamlit run disease_prediction_Dashboard.py
+
+(# disease_prediction_Dashboard.py is file name)
+
+3.THEN HTTPS PAGE WILL OPEN 
+
+4. ENTER PATIENT DETAILS AND VIEW THE DISEASE 
+-----------------------------------------------------------------------------------------------------------------------------------
