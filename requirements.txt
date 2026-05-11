@@ -1,0 +1,22 @@
+Python libraries:
+
+pandas → For dataset handling and preprocessing.
+
+numpy → Numerical operations and array handling.
+
+scikit-learn → Machine learning models and evaluation metrics.
+
+matplotlib & seaborn → Graphs, charts, and visualizations.
+
+streamlit → Interactive dashboard deployment.
+
+imbalanced-learn → SMOTE balancing for imbalanced datasets.
+
+openpyxl → Excel file support for dataset input/output.
+----------------------------------------------------------------------------------
+
+>>bash
+
+pip install -r requirements.txt
+
+----------------------------------------------------------------------------------------
